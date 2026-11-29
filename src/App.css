@@ -42,7 +42,7 @@ header .nav-inner {
     padding: 7px;
     border-radius: 31px;
 }
-header nav button {
+header nav a {
     font-size: 24px;
     padding: 10px 20px;
     border-radius: 24px;
@@ -53,11 +53,12 @@ header nav button {
     text-transform: uppercase;
     transition-duration: 0.3s;
     color: #343d29;
+    display: inline-block;
 }
-header nav button:hover {
+header nav a:hover {
     color: #F0F8EA;
 }
-header nav button.active {
+header nav a.active {
     background-color: #E4572E;
     color: #F0F8EA;
 }
